@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-dock"
+version = "0.1.0"
+description = "Clean-room re-implementation of the Research Monte-Carlo docking program (Hart, Ness & Read 1997)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "rdkit",
+]
+
+[project.scripts]
+research-dock = "research_dock.cli:main"
+
+[tool.setuptools]
+packages = ["research_dock", "research_dock.ff", "research_dock.prep"]
+
+# The package also runs without installation:
+#   python3 -m research_dock.cli dock ...
+#   python3 run_casp.py <TARGET>

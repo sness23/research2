@@ -1,0 +1,17 @@
+# casp16 single-ligand targets for the Phase-1 baseline (input receptor + crystal refs).
+# Spread across the three protein families: L1xxx Chymase, L3xxx Autotaxin, L4xxx Mpro.
+L1001
+L1002
+L1003
+L3006
+L3034
+L3058
+L3083
+L3087
+L3111
+L3136
+L3161
+L3185
+L4010
+L4011
+L4013
